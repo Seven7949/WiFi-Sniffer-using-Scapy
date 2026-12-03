@@ -1,4 +1,8 @@
 # WiFi-Sniffer-using-Scapy
+
+> ## ⚠️ Responsible use
+> This tool is provided for **education, research, and authorized security testing only**. Use it **only** on systems, networks, and accounts you own or have explicit written permission to test. Unauthorized use may be illegal. You are responsible for complying with all applicable laws; the author assumes no liability for misuse.
+
 It’ll capture WiFi packets flying through the air like gossip at a high school lunch table.
 from scapy.all import *
 import os
